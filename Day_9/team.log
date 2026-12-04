@@ -1,0 +1,7 @@
+2026-12-03 23:23:48,108 - INFO - Balloon Room Agent Team initialized successfully
+2026-12-03 23:24:13,155 - INFO - Balloon Room Agent Team initialized successfully
+2026-12-03 23:24:14,467 - INFO - Supervisor selected: marketing
+2026-12-03 23:24:14,469 - INFO - Marketing Agent started
+2026-12-03 23:24:16,175 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 23:24:16,186 - INFO - Marketing Agent completed
+2026-12-03 23:26:35,694 - INFO - Balloon Room Agent Team initialized successfully
